@@ -1,0 +1,4 @@
+The stuff provided in this package is done to ease porting of non-portable
+Emacs lisp code.  Please do not use the stuff here in new code.
+
+- The XEmacs Development Team.

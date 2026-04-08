@@ -1,0 +1,19 @@
+(fsf-compat
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority high
+   category CATEGORY
+   dump nil
+   description "FSF Emacs compatibility files."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (overlay thingatpt timer x-popup-menu goto-addr cl-lib nadvice)
+   requires (REQUIRES)
+   type single
+))
